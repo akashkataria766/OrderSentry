@@ -1,0 +1,7 @@
+Pillow>=10.0
+pytesseract>=0.3.10
+numpy>=2.0,<3
+joblib>=1.2
+
+# Optional: only needed for the alternate Streamlit demo (app.py)
+# streamlit>=1.30
